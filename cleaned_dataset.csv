@@ -1,0 +1,11 @@
+Patient_ID,Patient_Age,Gender,Blood_Pressure,Disease_Diagnosed,Treatment_Cost,Admission_Date,Age_Group
+P-501,45,Male,120/80,Diabetes,12000,2026-01-15,
+P-502,195,M,135/85,Diabetes,8500,2026-01-16,
+P-502,195,M,135/85,Diabetes,8500,2026-01-16,
+P-503,62,Female,140/90,Hypertention,25000,2026-01-17,
+P-504,,F,110/70,Flu,1500,2026-01-18,
+P-505,33,Female,999/999,Flu,2100,,
+P-506,58,m,150/95,Diabetes,-5000,2026-01-20,
+P-507,29,Male,115/75,Diabetes,,2026-01-21,
+P-508,72,Female,145/100,Hypertension,31000,2026-01-22,
+P-509,51,Male,130/85,Diabtes,14500,2026-01-23,
